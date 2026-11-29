@@ -565,34 +565,61 @@
 │  📍 Uruguay                 │
 └──────────────────────────────┘`,
 
-        skills: () => `⚡ Lenguajes: HTML, CSS, JS, Java, Python, Bash, SQL
-🔧 Herramientas: VS Code, IntelliJ, Git, GitHub, Docker, VirtualBox, Proxmox
-🛡️ CyberSec: Wireshark, Nmap, Kali, EDR, Firewall, IDS/IPS, SIEM, SOAR, IAM
-☁️ Cloud & Redes: Google Cloud, Linux, Arch, Redes, Win Server, Packet Tracer
-🎮 Educación: Scratch, Micro:Bit, AI/ML, EndPoint Manager`,
+        skills: () => `⚡ Lenguajes: HTML, CSS, JavaScript, Java, Python, PHP, Bash, SQL
+🔧 Desarrollo y herramientas: VS Code, IntelliJ IDEA, Git, GitHub, Docker, VirtualBox, Scratch, Micro:Bit, AI/ML
+☁️ Sistemas, redes y cloud: Linux, Arch Linux, Kali Linux, Windows Server, Google Cloud, Redes, Proxmox, CISCO Packet Tracer
+🛡️ Ciberseguridad: Wireshark, Nmap, Firewall, IDS/IPS, SIEM, SOAR, IAM, EDR, Endpoint Manager
+🎓 Informática educativa: Pedagogía, didáctica, planificación, Scratch y Micro:Bit
+📊 Gestión: Memory Conty, herramientas ofimáticas y fundamentos de contabilidad
+
+Áreas principales: Educación · Desarrollo · Ciberseguridad · Soporte técnico`,
 
         contact: () => `📧 Email: sosat279@gmail.com
 🐙 GitHub: github.com/retr0Sys
 🔗 LinkedIn: linkedin.com/in/thiago-sosa-993a673a6`,
 
-        certs: () => `📜 Connect and Protect: Networks and Network Security | Coursea
-📜 Play It Safe: Manage Security Risks in Cybersecurity | Coursea
-📜 Cybersecurity Foundation Google | Coursea
-📜 Fortinet Certified Fundamentals Cybersecurity
-📜 Technical Introduction to Cybersecurity Fortinet
-📜 Getting Started in Cybersecurity Fortinet
-📜 Introduction to the Threat Landscape Fortinet
-📜 Google Cloud Cybersecurity
-📜 OPSWAT — Protección de Infraestructura Crítica
-📜 Junior Cybersecurity Analyst Career Path
-📜 Cyber Threat Management
-📜 Network Defense
-📜 Endpoint Security
-📜 Networking Devices & Initial Configuration
-📜 Networking Basics
-📜 Introduction to Cybersecurity
-📜 Certificado en Ciberseguridad y Hacking Ético
-📜 Certificado Inteligencia Artificial`,
+        certs: () => `📜 Google / Coursera:
+  — The Bits and Bytes of Computer Networking
+  — Technical Support Fundamentals
+  — Accelerate Your Job Search with AI
+  — Google Cybersecurity Professional Certificate
+  — Fundamentos profesionales de Google Cloud Cybersecurity
+  — Módulos del programa de Ciberseguridad de Google
+
+📜 Cisco / Credly:
+  — Introduction to Modern AI
+  — Junior Cybersecurity Analyst Career Path
+  — Cyber Threat Management
+  — Network Defense
+  — Endpoint Security
+  — Networking Devices & Initial Configuration
+  — Networking Basics
+  — Introduction to Cybersecurity
+
+📜 Fortinet / Credly:
+  — Certified Fundamentals Cybersecurity
+  — NSE 1 y NSE 2 Certified in Cybersecurity
+  — Technical Introduction to Cybersecurity
+  — Getting Started in Cybersecurity
+  — Introduction to the Threat Landscape
+
+📜 UTEC y AGESIC:
+  — Fundamentos de SIEM
+  — Ciberseguridad en programación y servidores web
+  — Bases de datos con MySQL y SQL Server
+  — Firewall e IPS
+  — Redes y Linux
+  — Windows Server
+
+📜 OPSWAT:
+  — Introduction to Critical Infrastructure Protection
+
+📜 Formación adicional:
+  — Ciberseguridad y hacking ético
+  — Inteligencia Artificial
+  — Data Science con IA
+
+Más certificaciones en LinkedIn → linkedin.com/in/thiago-sosa-993a673a6`,
 
         clear: () => '__CLEAR__',
         exit: () => '__EXIT__'
