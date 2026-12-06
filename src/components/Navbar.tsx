@@ -10,7 +10,7 @@ interface NavbarProps {
   onOpenTerminal: () => void;
 }
 
-const observedIds = ['about', 'professions', 'timeline', 'projects', 'guides', 'certifications', 'contact'];
+const observedIds = ['about', 'certifications', 'professions', 'timeline', 'projects', 'contact'];
 
 export function Navbar({
   lang,
@@ -26,10 +26,9 @@ export function Navbar({
   const links = [
     { id: 'about', href: '#about', label: t.about },
     { id: 'professions', href: '#professions', label: t.professions },
+    { id: 'certifications', href: '#certifications', label: t.certs },
     { id: 'timeline', href: '#timeline', label: t.timeline },
     { id: 'projects', href: '#projects', label: t.projects },
-    { id: 'guides', href: '#guides', label: t.guides },
-    { id: 'certifications', href: '#certifications', label: t.certs },
     { id: 'contact', href: '#contact', label: t.contact },
   ];
 
@@ -91,9 +90,8 @@ export function Navbar({
               <a
                 key={link.href}
                 href={link.href}
-                className={`relative py-1 text-sm font-medium transition-colors ${
-                  isActive ? 'text-white' : 'text-slate-400 hover:text-white'
-                }`}
+                className={`relative py-1 text-sm font-medium transition-colors ${isActive ? 'text-white' : 'text-slate-400 hover:text-white'
+                  }`}
               >
                 {link.label}
                 {isActive && (
@@ -165,9 +163,8 @@ export function Navbar({
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-white/[0.05] hover:text-white ${
-                  activeSection === link.id ? 'bg-white/[0.04] text-white' : 'text-slate-300'
-                }`}
+                className={`rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-white/[0.05] hover:text-white ${activeSection === link.id ? 'bg-white/[0.04] text-white' : 'text-slate-300'
+                  }`}
               >
                 {link.label}
               </a>

@@ -11,7 +11,6 @@ export const copy = {
       professions: 'Profesiones',
       timeline: 'Formación',
       projects: 'Proyectos',
-      guides: 'Apuntes',
       certs: 'Certificaciones',
       contact: 'Contacto',
       cmdHint: 'Buscar',
@@ -137,13 +136,6 @@ export const copy = {
         close: 'Cerrar',
       },
     },
-    guides: {
-      title: 'Apuntes y Guías',
-      subtitle: 'Notas breves donde combino docencia, sistemas y ciberseguridad.',
-      read: 'Leer apunte',
-      close: 'Cerrar',
-      empty: 'No hay apuntes para este enfoque.',
-    },
     certs: {
       title: 'Certificaciones',
       subtitle: 'Credenciales verificables seleccionadas de más de 73 certificaciones completadas.',
@@ -197,7 +189,6 @@ export const copy = {
       professions: 'Professions',
       timeline: 'Education',
       projects: 'Projects',
-      guides: 'Notes',
       certs: 'Certifications',
       contact: 'Contact',
       cmdHint: 'Quick jump',
@@ -322,13 +313,6 @@ export const copy = {
         takeaway: 'Takeaway',
         close: 'Close',
       },
-    },
-    guides: {
-      title: 'Notes & Guides',
-      subtitle: 'Short technical notes bridging teaching, systems, and cybersecurity.',
-      read: 'Read note',
-      close: 'Close',
-      empty: 'No notes match this focus.',
     },
     certs: {
       title: 'Certifications',

@@ -1,4 +1,4 @@
-import { Code2, GraduationCap, Languages } from 'lucide-react';
+import { Code2, GraduationCap } from 'lucide-react';
 import { copy } from '../data/i18n';
 import type { Lang } from '../types/portfolio';
 
@@ -37,7 +37,7 @@ export function AboutSection({ lang }: AboutSectionProps) {
             </div>
           </div>
 
-          <div className="flex flex-col gap-3.5 lg:col-span-5">
+          <div className="flex flex-col justify-center gap-3.5 lg:col-span-5">
             <div className="rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5">
               <div className="flex items-start gap-3.5">
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
@@ -62,20 +62,6 @@ export function AboutSection({ lang }: AboutSectionProps) {
                     {t.cards.focusLabel}
                   </p>
                   <p className="mt-1 text-sm font-semibold text-white">{t.cards.focusValue}</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5">
-              <div className="flex items-start gap-3.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
-                  <Languages className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="font-mono text-[11px] uppercase tracking-wider text-slate-400">
-                    {t.cards.langLabel}
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-white">{t.cards.langValue}</p>
                 </div>
               </div>
             </div>

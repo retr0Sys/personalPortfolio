@@ -80,22 +80,6 @@ export interface ProjectItem {
   caseStudy: ProjectCaseStudy;
 }
 
-export interface GuideItem {
-  id: string;
-  tag: LocalizedText;
-  lens: LensId[];
-  readTime: LocalizedText;
-  title: LocalizedText;
-  summary: LocalizedText;
-  sections: Array<{
-    heading: LocalizedText;
-    body: LocalizedText;
-    code?: string;
-  }>;
-  externalUrl?: string;
-  externalLabel?: LocalizedText;
-}
-
 export function toThumbPath(imagePath: string): string {
   const dotIdx = imagePath.lastIndexOf('.');
   const slashIdx = imagePath.lastIndexOf('/');

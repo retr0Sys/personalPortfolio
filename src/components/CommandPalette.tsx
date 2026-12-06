@@ -54,11 +54,10 @@ export function CommandPalette({
     return [
       { id: 'nav-about', group: 'navigation', label: t.nav.about, hint: '#about', run: () => jumpTo('#about') },
       { id: 'nav-prof', group: 'navigation', label: t.nav.professions, hint: '#professions', run: () => jumpTo('#professions') },
+      { id: 'nav-certs', group: 'navigation', label: t.nav.certs, hint: '#certifications', run: () => jumpTo('#certifications') },
       { id: 'nav-tech', group: 'navigation', label: t.tech.title, hint: '#tech', run: () => jumpTo('#tech') },
       { id: 'nav-timeline', group: 'navigation', label: t.nav.timeline, hint: '#timeline', run: () => jumpTo('#timeline') },
       { id: 'nav-projects', group: 'navigation', label: t.nav.projects, hint: '#projects', run: () => jumpTo('#projects') },
-      { id: 'nav-guides', group: 'navigation', label: t.nav.guides, hint: '#guides', run: () => jumpTo('#guides') },
-      { id: 'nav-certs', group: 'navigation', label: t.nav.certs, hint: '#certifications', run: () => jumpTo('#certifications') },
       { id: 'nav-contact', group: 'navigation', label: t.nav.contact, hint: '#contact', run: () => jumpTo('#contact') },
 
       {
@@ -194,9 +193,8 @@ export function CommandPalette({
                   type="button"
                   onClick={item.run}
                   onMouseEnter={() => setSelectedIdx(idx)}
-                  className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm transition ${
-                    active ? 'bg-white/[0.08] text-white' : 'text-slate-300 hover:bg-white/[0.04]'
-                  }`}
+                  className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm transition ${active ? 'bg-white/[0.08] text-white' : 'text-slate-300 hover:bg-white/[0.04]'
+                    }`}
                 >
                   <span className="flex items-center gap-3">
                     {renderIcon(item)}

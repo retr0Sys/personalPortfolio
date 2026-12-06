@@ -4,7 +4,6 @@ import { AboutSection } from './components/AboutSection';
 import { CertificationsVault } from './components/CertificationsVault';
 import { CommandPalette } from './components/CommandPalette';
 import { ContactFooter } from './components/ContactFooter';
-import { GuidesSection } from './components/GuidesSection';
 import { HeroBento } from './components/HeroBento';
 import { LightboxModal, type LightboxPayload } from './components/LightboxModal';
 import { Navbar } from './components/Navbar';
@@ -32,7 +31,6 @@ export function App() {
   const [commandOpen, setCommandOpen] = useState(false);
   const [terminalOpen, setTerminalOpen] = useState(false);
   const [projectModalOpen, setProjectModalOpen] = useState(false);
-  const [guideModalOpen, setGuideModalOpen] = useState(false);
   const [showTop, setShowTop] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
@@ -40,7 +38,7 @@ export function App() {
   const [lightboxIdx, setLightboxIdx] = useState(-1);
 
   const anyModalOpen =
-    commandOpen || terminalOpen || projectModalOpen || guideModalOpen || lightboxIdx >= 0;
+    commandOpen || terminalOpen || projectModalOpen || lightboxIdx >= 0;
 
   const notify = useCallback((message: string) => {
     setToast(message);
@@ -151,6 +149,13 @@ export function App() {
           onSelectLens={setActiveLens}
         />
 
+        <CertificationsVault
+          lang={lang}
+          activeLens={activeLens}
+          onClearLens={clearLens}
+          onInspectCert={handleInspectCert}
+        />
+
         <TechStackSection lang={lang} activeLens={activeLens} onClearLens={clearLens} />
 
         <TimelineSection lang={lang} activeLens={activeLens} onClearLens={clearLens} />
@@ -161,20 +166,6 @@ export function App() {
           onClearLens={clearLens}
           onInspectImage={handleInspectProject}
           onModalToggle={setProjectModalOpen}
-        />
-
-        <GuidesSection
-          lang={lang}
-          activeLens={activeLens}
-          onClearLens={clearLens}
-          onModalToggle={setGuideModalOpen}
-        />
-
-        <CertificationsVault
-          lang={lang}
-          activeLens={activeLens}
-          onClearLens={clearLens}
-          onInspectCert={handleInspectCert}
         />
 
         <ContactFooter
