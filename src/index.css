@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --lens-accent: #22d3ee;
+    --lens-accent-soft: rgba(34, 211, 238, 0.10);
+    --lens-accent-border: rgba(34, 211, 238, 0.30);
+  }
+
+  [data-lens="educacion"] {
+    --lens-accent: #34d399;
+    --lens-accent-soft: rgba(52, 211, 153, 0.10);
+    --lens-accent-border: rgba(52, 211, 153, 0.32);
+  }
+
+  [data-lens="cybersec"] {
+    --lens-accent: #22d3ee;
+    --lens-accent-soft: rgba(34, 211, 238, 0.10);
+    --lens-accent-border: rgba(34, 211, 238, 0.32);
+  }
+
+  [data-lens="dev"] {
+    --lens-accent: #a78bfa;
+    --lens-accent-soft: rgba(167, 139, 250, 0.10);
+    --lens-accent-border: rgba(167, 139, 250, 0.32);
+  }
+
+  [data-lens="tecnico"] {
+    --lens-accent: #fbbf24;
+    --lens-accent-soft: rgba(251, 191, 36, 0.10);
+    --lens-accent-border: rgba(251, 191, 36, 0.32);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    font-family: var(--font-sans);
+    background-color: #060911;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.bg-subtle-glow {
+  background: radial-gradient(
+    720px circle at 20% 0%,
+    var(--lens-accent-soft),
+    transparent 65%
+  );
+}
+
+.lens-text {
+  color: var(--lens-accent);
+}
+
+.lens-border {
+  border-color: var(--lens-accent-border);
+}
+
+.lens-bg-soft {
+  background-color: var(--lens-accent-soft);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #060911;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
