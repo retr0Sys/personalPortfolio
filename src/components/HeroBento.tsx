@@ -6,7 +6,6 @@ import {
   GraduationCap,
   Languages,
   Link2,
-  Terminal,
 } from 'lucide-react';
 import { copy } from '../data/i18n';
 import { toThumbPath, type Lang, type LensId } from '../types/portfolio';
@@ -15,7 +14,6 @@ interface HeroBentoProps {
   lang: Lang;
   activeLens: LensId;
   onChangeLens: (lens: LensId) => void;
-  onOpenTerminal: () => void;
   onNotify: (msg: string) => void;
 }
 
@@ -25,7 +23,6 @@ export function HeroBento({
   lang,
   activeLens,
   onChangeLens,
-  onOpenTerminal,
   onNotify,
 }: HeroBentoProps) {
   const t = copy[lang].hero;
@@ -126,14 +123,6 @@ export function HeroBento({
               >
                 {t.ctaSecondary}
               </a>
-              <button
-                type="button"
-                onClick={onOpenTerminal}
-                className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-[#070b14] px-4 py-2.5 font-mono text-xs font-medium text-slate-300 transition hover:border-white/25 hover:text-white"
-              >
-                <Terminal className="h-3.5 w-3.5 lens-text" />
-                <span>{t.ctaTerminal}</span>
-              </button>
             </div>
           </div>
 

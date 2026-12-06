@@ -19,7 +19,7 @@ export function AboutSection({ lang }: AboutSectionProps) {
           <div className="mt-3 h-0.5 w-12 rounded-full bg-current lens-text opacity-80" />
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-12">
+        <div className="mt-10 grid items-center gap-8 lg:grid-cols-12">
           <div className="space-y-4 text-[15px] leading-relaxed text-slate-300 lg:col-span-7">
             {t.paragraphs.map((paragraph, index) => (
               <p key={index}>{paragraph}</p>
@@ -37,10 +37,10 @@ export function AboutSection({ lang }: AboutSectionProps) {
             </div>
           </div>
 
-          <div className="flex flex-col justify-center gap-3.5 lg:col-span-5">
-            <div className="rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5">
-              <div className="flex items-start gap-3.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
+          <div className="flex flex-col items-center justify-center gap-4 lg:col-span-5">
+            <div className="w-full max-w-md rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 text-center">
+              <div className="flex flex-col items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
                   <GraduationCap className="h-5 w-5" />
                 </div>
                 <div>
@@ -52,9 +52,9 @@ export function AboutSection({ lang }: AboutSectionProps) {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5">
-              <div className="flex items-start gap-3.5">
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
+            <div className="w-full max-w-md rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 text-center">
+              <div className="flex flex-col items-center gap-3">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
                   <Code2 className="h-5 w-5" />
                 </div>
                 <div>

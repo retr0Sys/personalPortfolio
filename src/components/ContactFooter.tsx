@@ -1,19 +1,17 @@
 import { useState } from 'react';
-import { Check, Command, Copy, Github, Linkedin, Mail, Terminal } from 'lucide-react';
+import { Check, Copy, Github, Linkedin, Mail, Terminal } from 'lucide-react';
 import { copy, getContactEmail } from '../data/i18n';
 import type { Lang } from '../types/portfolio';
 
 interface ContactFooterProps {
   lang: Lang;
   onOpenTerminal: () => void;
-  onOpenCommand: () => void;
   onNotify: (msg: string) => void;
 }
 
 export function ContactFooter({
   lang,
   onOpenTerminal,
-  onOpenCommand,
   onNotify,
 }: ContactFooterProps) {
   const t = copy[lang].contact;
@@ -122,15 +120,6 @@ export function ContactFooter({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={onOpenCommand}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-slate-300 transition hover:border-white/25 hover:text-white"
-              title={f.cmdHint}
-            >
-              <Command className="h-3.5 w-3.5" />
-              <span>Ctrl+K</span>
-            </button>
             <button
               type="button"
               onClick={onOpenTerminal}

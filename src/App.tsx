@@ -137,7 +137,6 @@ export function App() {
           lang={lang}
           activeLens={activeLens}
           onChangeLens={setActiveLens}
-          onOpenTerminal={() => setTerminalOpen(true)}
           onNotify={notify}
         />
 
@@ -171,7 +170,6 @@ export function App() {
         <ContactFooter
           lang={lang}
           onOpenTerminal={() => setTerminalOpen(true)}
-          onOpenCommand={() => setCommandOpen(true)}
           onNotify={notify}
         />
       </main>
