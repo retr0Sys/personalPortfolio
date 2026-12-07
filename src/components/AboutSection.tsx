@@ -1,4 +1,4 @@
-import { Code2, GraduationCap } from 'lucide-react';
+import { GraduationCap, Laptop, MapPin, ShieldCheck } from 'lucide-react';
 import { copy } from '../data/i18n';
 import type { Lang } from '../types/portfolio';
 
@@ -57,22 +57,41 @@ export function AboutSection({ lang }: AboutSectionProps) {
                     {t.cards.degreeLabel}
                   </p>
                   <p className="mt-1 text-sm font-semibold text-white">{t.cards.degreeValue}</p>
-                  <p className="mt-1 font-mono text-[11px] text-slate-400">CeRP del Litoral</p>
+                  <p className="mt-1 font-mono text-[11px] text-slate-400">{t.cards.degreeSub}</p>
                 </div>
               </div>
             </div>
 
-            <div className="tech-card w-full max-w-md rounded-2xl border border-white/[0.08] bg-gradient-to-b from-[#0e1422]/90 to-[#0b101b]/90 p-6 text-center transition hover:border-cyan-400/30">
-              <div className="flex flex-col items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-cyan-500/25 bg-cyan-500/10 text-cyan-300">
-                  <Code2 className="h-5 w-5" />
-                </div>
-                <div>
-                  <p className="font-mono text-[11px] uppercase tracking-wider text-cyan-300/80">
-                    {t.cards.focusLabel}
-                  </p>
-                  <p className="mt-1 text-sm font-semibold text-white">{t.cards.focusValue}</p>
-                </div>
+            <div className="tech-card w-full max-w-md rounded-2xl border border-white/[0.08] bg-gradient-to-b from-[#0e1422]/90 to-[#0b101b]/90 p-6 transition hover:border-cyan-400/30">
+              <div className="flex items-center justify-center gap-2">
+                <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" aria-hidden="true" />
+                <p className="font-mono text-[11px] uppercase tracking-wider text-cyan-300/85">
+                  {t.cards.practiceLabel}
+                </p>
+              </div>
+
+              <div className="mt-4 space-y-3">
+                {t.cards.practiceItems.map((item, index) => {
+                  const Icon = index === 0 ? MapPin : index === 1 ? Laptop : ShieldCheck;
+                  return (
+                    <div
+                      key={item.label}
+                      className="flex items-start gap-3 rounded-xl border border-white/[0.05] bg-white/[0.02] px-3.5 py-2.5"
+                    >
+                      <div className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-cyan-500/20 bg-cyan-500/10 text-cyan-300">
+                        <Icon className="h-3.5 w-3.5" />
+                      </div>
+                      <div className="min-w-0">
+                        <p className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                          {item.label}
+                        </p>
+                        <p className="mt-0.5 text-xs leading-relaxed font-medium text-slate-200">
+                          {item.value}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           </div>

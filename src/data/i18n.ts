@@ -75,8 +75,13 @@ export const copy = {
       cards: {
         degreeLabel: 'Formación',
         degreeValue: 'Profesorado en Informática (en curso)',
-        focusLabel: 'Enfoque',
-        focusValue: 'Educación + IT + CyberSecurity + Desarrollo + Contabilidad',
+        degreeSub: 'CeRP del Litoral · 2024 — Actualidad',
+        practiceLabel: 'En la práctica',
+        practiceItems: [
+          { label: 'Base', value: 'Salto, Uruguay · Remoto y presencial' },
+          { label: 'Día a día', value: 'Didáctica IT · Linux & redes · Web / Java / Python' },
+          { label: 'Respaldo', value: 'Google · Cisco · Fortinet · UTEC / AGESIC · OPSWAT' },
+        ],
         langLabel: 'Idiomas',
         langValue: 'Español (nativo) · Inglés avanzado (6° años — EIS Salto)',
       },
@@ -253,8 +258,13 @@ export const copy = {
       cards: {
         degreeLabel: 'Education',
         degreeValue: 'Computer Science Teaching Degree (in progress)',
-        focusLabel: 'Focus',
-        focusValue: 'Education + IT + CyberSecurity + Dev + Accounting',
+        degreeSub: 'CeRP del Litoral · 2024 — Present',
+        practiceLabel: 'In practice',
+        practiceItems: [
+          { label: 'Base', value: 'Salto, Uruguay · Remote & on-site' },
+          { label: 'Day to day', value: 'CS teaching · Linux & networks · Web / Java / Python' },
+          { label: 'Credentials', value: 'Google · Cisco · Fortinet · UTEC / AGESIC · OPSWAT' },
+        ],
         langLabel: 'Languages',
         langValue: 'Spanish (native) · Advanced English (6th year — EIS Salto)',
       },
