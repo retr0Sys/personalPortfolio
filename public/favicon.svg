@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#060911" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.18" r="0.82">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#818cf8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#060911" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Base rounded tile -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bgGrad)" />
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#glow)" />
+  <rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-opacity="0.88" />
+
+  <!-- Subtle architectural grid lines -->
+  <path d="M22 4 V60 M42 4 V60 M4 22 H60 M4 42 H60" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+
+  <!-- Clean geometric T -->
+  <path
+    d="M12.5 21 H31.5 V26 H24.5 V44 H19.5 V26 H12.5 Z"
+    fill="#f8fafc"
+  />
+
+  <!-- Clean geometric S with cyan-indigo gradient -->
+  <path
+    d="M50 25.5 C50 22.5 47.4 20.8 43 20.8 C38.3 20.8 35.3 23 35.3 26.8 C35.3 30.2 37.8 32 42.3 33.1 L44.2 33.6 C46.4 34.1 47.2 35 47.2 36.4 C47.2 38.2 45.4 39.4 42.6 39.4 C39.9 39.4 38.2 38.4 37.6 36.8 L33.4 38.6 C34.6 42.2 38 44.3 42.7 44.3 C48.4 44.3 51.8 41.3 51.8 36.6 C51.8 32.6 49.4 30.3 44.6 29.1 L42.7 28.6 C40.6 28.1 39.9 27.4 39.9 26.3 C39.9 25 41.1 24.2 43 24.2 C45.1 24.2 46.4 25.1 46.8 26.6 Z"
+    fill="url(#accentGrad)"
+  />
+</svg>
