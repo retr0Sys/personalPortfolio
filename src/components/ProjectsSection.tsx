@@ -51,7 +51,8 @@ export function ProjectsSection({
             <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {t.title}
             </h2>
-            <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+            <div className="section-bar" />
+            <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
             <FocusBadge lang={lang} activeLens={activeLens} onClear={onClearLens} />
           </div>
 
@@ -82,7 +83,7 @@ export function ProjectsSection({
             return (
               <article
                 key={project.id}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0b101b] transition hover:border-white/20"
+                className="tech-card group flex flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-[#0b101b] transition duration-200 hover:-translate-y-0.5 hover:border-white/20"
               >
                 <button
                   type="button"

@@ -10,7 +10,7 @@ interface NavbarProps {
   onOpenTerminal: () => void;
 }
 
-const observedIds = ['about', 'certifications', 'professions', 'timeline', 'projects', 'contact'];
+const observedIds = ['about', 'professions', 'certifications', 'timeline', 'projects', 'contact'];
 
 export function Navbar({
   lang,
@@ -33,38 +33,37 @@ export function Navbar({
   ];
 
   useEffect(() => {
-    const onScroll = () => {
+    const updateActive = () => {
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       const ratio = docHeight > 0 ? Math.min(1, Math.max(0, window.scrollY / docHeight)) : 0;
       if (progressRef.current) {
         progressRef.current.style.transform = `scaleX(${ratio})`;
       }
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
 
-  useEffect(() => {
-    const elements = observedIds
-      .map((id) => document.getElementById(id))
-      .filter((el): el is HTMLElement => el !== null);
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) {
+        setActiveSection('contact');
+        return;
+      }
 
-    if (elements.length === 0) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
+      let current = '';
+      for (const id of observedIds) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= 160) {
+          current = id;
         }
-      },
-      { threshold: 0.25, rootMargin: '-80px 0px -50% 0px' }
-    );
+      }
+      setActiveSection(current);
+    };
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    updateActive();
+    window.addEventListener('scroll', updateActive, { passive: true });
+    window.addEventListener('resize', updateActive, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateActive);
+      window.removeEventListener('resize', updateActive);
+    };
   }, []);
 
   return (

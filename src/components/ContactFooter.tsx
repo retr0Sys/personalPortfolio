@@ -1,17 +1,15 @@
 import { useState } from 'react';
-import { Check, Copy, Github, Linkedin, Mail, Terminal } from 'lucide-react';
+import { Check, Copy, Github, Linkedin, Mail } from 'lucide-react';
 import { copy, getContactEmail } from '../data/i18n';
 import type { Lang } from '../types/portfolio';
 
 interface ContactFooterProps {
   lang: Lang;
-  onOpenTerminal: () => void;
   onNotify: (msg: string) => void;
 }
 
 export function ContactFooter({
   lang,
-  onOpenTerminal,
   onNotify,
 }: ContactFooterProps) {
   const t = copy[lang].contact;
@@ -39,12 +37,13 @@ export function ContactFooter({
             <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {t.title}
             </h2>
-            <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+            <div className="section-bar" />
+            <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
           </div>
 
           <div className="mt-10 grid gap-4 md:grid-cols-3">
             {/* Email Card */}
-            <div className="flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6">
+            <div className="tech-card flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 transition hover:border-white/20">
               <div>
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] lens-text">
                   <Mail className="h-5 w-5" />
@@ -76,7 +75,7 @@ export function ContactFooter({
               href="https://github.com/retr0Sys"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 transition hover:border-white/25"
+              className="tech-card group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 transition hover:border-white/25"
             >
               <div>
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-200 group-hover:text-white">
@@ -95,7 +94,7 @@ export function ContactFooter({
               href="https://www.linkedin.com/in/thiago-sosa-993a673a6/"
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 transition hover:border-white/25"
+              className="tech-card group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-6 transition hover:border-white/25"
             >
               <div>
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-slate-200 group-hover:text-white">
@@ -112,24 +111,10 @@ export function ContactFooter({
         </div>
       </section>
 
-      <footer className="border-t border-white/[0.07] bg-[#04070d] py-10">
-        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6">
-          <div className="space-y-1">
-            <p className="text-sm text-slate-300">{f.built}</p>
-            <p className="font-mono text-xs text-slate-500">{f.rights}</p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={onOpenTerminal}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 font-mono text-xs text-slate-300 transition hover:border-white/25 hover:text-white"
-              title={f.terminalHint}
-            >
-              <Terminal className="h-3.5 w-3.5 lens-text" />
-              <span>&gt;_ Ctrl+Alt+T</span>
-            </button>
-          </div>
+      <footer className="border-t border-white/[0.07] bg-[#04070d]/90 py-10">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 px-4 sm:flex-row sm:items-center sm:px-6">
+          <p className="text-sm text-slate-300">{f.built}</p>
+          <p className="font-mono text-xs text-slate-500">{f.rights}</p>
         </div>
       </footer>
     </>

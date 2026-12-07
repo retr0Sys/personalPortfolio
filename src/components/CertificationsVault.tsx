@@ -69,7 +69,8 @@ export function CertificationsVault({
             <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {t.title}
             </h2>
-            <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+            <div className="section-bar" />
+            <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
             <FocusBadge lang={lang} activeLens={activeLens} onClear={onClearLens} />
           </div>
           <div className="font-mono text-xs text-slate-400">
@@ -155,7 +156,7 @@ export function CertificationsVault({
               return (
                 <article
                   key={cert.id}
-                  className="group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-4 transition hover:border-white/20"
+                  className="tech-card group flex flex-col justify-between rounded-2xl border border-white/[0.08] bg-[#0b101b] p-4 transition duration-200 hover:-translate-y-0.5 hover:border-white/20"
                 >
                   <div>
                     <div className="flex items-start gap-3.5">

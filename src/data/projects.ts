@@ -16,16 +16,16 @@ export const projects: ProjectItem[] = [
     stack: ['Python', 'Redes', 'Auditoría', 'Educación'],
     caseStudy: {
       context: {
-        es: 'Quienes comienzan en auditoría de redes suelen lidiar con múltiples comandos sueltos para obtener un diagnóstico claro de hosts y puertos.',
-        en: 'Beginners in network auditing often juggle separate CLI tools just to build a clear host and port overview.',
+        es: 'Al empezar en auditoría de redes suele costar armar una vista clara de hosts y puertos usando varios comandos por separado.',
+        en: 'Starting out in network auditing often means running several separate CLI tools just to see hosts and open ports clearly.',
       },
       approach: {
-        es: 'Se diseñó una herramienta centralizada con foco didáctico que estructura la recolección de datos de red y presenta resultados legibles.',
-        en: 'Built a focused educational utility that structures network discovery data and outputs readable diagnostic summaries.',
+        es: 'Reuní las consultas básicas en una sola herramienta en Python con salida ordenada y pensada para aprender.',
+        en: 'Grouped core discovery checks into a single Python tool with clean, learner-friendly output.',
       },
       takeaway: {
-        es: 'Conecta programación práctica en Python con fundamentos TCP/IP y criterio ético en el diagnóstico de redes.',
-        en: 'Connects practical Python development with TCP/IP fundamentals and responsible network diagnostics.',
+        es: 'Me permitió unir programación en Python con conceptos de redes TCP/IP y uso responsable.',
+        en: 'Brought together Python scripting, TCP/IP fundamentals, and responsible diagnostics.',
       },
     },
   },
@@ -44,16 +44,16 @@ export const projects: ProjectItem[] = [
     stack: ['Java / Web', 'Gestión', 'UI'],
     caseStudy: {
       context: {
-        es: 'Organizar cursos, inscripciones y seguimiento académico requiere flujos simples tanto para docentes como para estudiantes.',
-        en: 'Managing courses, enrollments, and academic tracking calls for simple workflows for both teachers and students.',
+        es: 'Llevar registro de cursos, inscripciones y entregas pide pantallas simples tanto para docentes como para alumnos.',
+        en: 'Tracking courses, enrollments, and progress works best when screens stay simple for both teachers and students.',
       },
       approach: {
-        es: 'Estructuración modular de vistas y lógica de administración priorizando claridad visual y validaciones consistentes.',
-        en: 'Modular UI and management logic focused on visual clarity and consistent input validation.',
+        es: 'Armé vistas separadas por rol y formularios validados para que gestionar el curso no sea engorroso.',
+        en: 'Structured role-based views and validated forms to keep daily course administration straightforward.',
       },
       takeaway: {
-        es: 'Consolidó buenas prácticas de diseño de interfaces y modelado de dominio aplicado al ámbito educativo.',
-        en: 'Strengthened UI design practices and domain modeling tailored to educational workflows.',
+        es: 'Práctica directa de diseño de interfaz y modelado de datos aplicado a un caso educativo real.',
+        en: 'Practical UI design and data modeling applied to an educational scenario.',
       },
     },
   },
@@ -72,16 +72,16 @@ export const projects: ProjectItem[] = [
     stack: ['Java', 'Gestión', 'Práctica'],
     caseStudy: {
       context: {
-        es: 'La operación diaria de un comercio exige coordinar mesas, pedidos y control administrativo sin fricción.',
-        en: 'Daily restaurant operations require coordinating tables, orders, and administrative tracking smoothly.',
+        es: 'En un restaurante hace falta coordinar mesas, pedidos y caja sin demoras ni pantallas confusas.',
+        en: 'Running a restaurant requires keeping tables, orders, and billing aligned without slow or confusing screens.',
       },
       approach: {
-        es: 'Implementación orientada a flujos reales de atención y registro administrativo con interfaz directa.',
-        en: 'Implemented real-world service and administrative tracking flows behind a straightforward interface.',
+        es: 'Implementé el flujo completo de atención y control administrativo buscando que cualquier usuario lo entienda rápido.',
+        en: 'Built the service and administrative workflow so any staff member can pick it up quickly.',
       },
       takeaway: {
-        es: 'Integró lógica de programación con nociones prácticas de administración y operación comercial.',
-        en: 'Combined programming logic with practical business and administrative workflow design.',
+        es: 'Unió lógica de programación con nociones reales de administración comercial.',
+        en: 'Combined programming logic with real-world business administration workflows.',
       },
     },
   },
@@ -100,16 +100,16 @@ export const projects: ProjectItem[] = [
     stack: ['Plan Ceibal', 'Didáctica', 'Hardware & Software'],
     caseStudy: {
       context: {
-        es: 'Explicar la diferencia entre hardware y software a estudiantes iniciales suele resultar abstracto si se enseña solo desde la teoría.',
-        en: 'Explaining hardware vs. software to beginners often feels abstract when taught purely as theory.',
+        es: 'Explicar la diferencia entre hardware y software a estudiantes que recién empiezan suele quedar abstracto si es solo teoría.',
+        en: 'Explaining hardware vs. software to beginners easily feels abstract when taught only from theory.',
       },
       approach: {
-        es: 'Diseño de un Recurso Educativo Abierto con metáforas accesibles ("cerebro y músculos digitales") y actividades interactivas.',
-        en: 'Designed an Open Educational Resource using clear analogies and interactive checkpoints.',
+        es: 'Armé un recurso interactivo usando metáforas cercanas ("cerebro y músculos digitales") y actividades cortas.',
+        en: 'Created an interactive module using everyday analogies ("digital brain and muscles") and short activities.',
       },
       takeaway: {
-        es: 'Experiencia real en producción de material didáctico abierto para el ecosistema educativo uruguayo.',
-        en: 'Hands-on experience authoring open didactic material for Uruguay’s public education ecosystem.',
+        es: 'Experiencia concreta publicando material didáctico abierto para Plan Ceibal.',
+        en: 'Real experience authoring open learning material for Plan Ceibal in Uruguay.',
       },
     },
   },
@@ -128,16 +128,16 @@ export const projects: ProjectItem[] = [
     stack: ['Ciberseguridad', 'Redes', 'Artículo'],
     caseStudy: {
       context: {
-        es: 'Comprender por qué el tráfico saliente representa un vector crítico suele quedar oculto detrás de jerga técnica.',
-        en: 'Understanding why outbound traffic can become a critical security vector is often buried in dense jargon.',
+        es: 'Entender por qué una conexión saliente puede convertirse en un riesgo suele quedar escondido detrás de mucha jerga técnica.',
+        en: 'Understanding why outbound traffic can become a security risk is often hidden behind heavy jargon.',
       },
       approach: {
-        es: 'Documento de investigación paso a paso explicando arquitectura cliente/servidor, diferencia con conexiones directas y medidas preventivas.',
-        en: 'Step-by-step research document contrasting direct vs. reverse sessions alongside preventive controls.',
+        es: 'Escribí una guía paso a paso comparando conexiones directas e inversas junto con formas concretas de prevenirlas.',
+        en: 'Wrote a step-by-step guide comparing direct vs. reverse connections alongside practical defenses.',
       },
       takeaway: {
-        es: 'Une investigación en ciberseguridad con divulgación clara orientada al aprendizaje responsable.',
-        en: 'Bridges cybersecurity research with clear, responsible technical writing.',
+        es: 'Combina estudio de ciberseguridad con explicación clara para quien está aprendiendo.',
+        en: 'Combines cybersecurity study with clear explanations for learners.',
       },
     },
   },

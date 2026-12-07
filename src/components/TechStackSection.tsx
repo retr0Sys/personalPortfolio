@@ -45,7 +45,8 @@ export function TechStackSection({ lang, activeLens, onClearLens }: TechStackSec
             <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {t.title}
             </h2>
-            <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+            <div className="section-bar" />
+            <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
             <FocusBadge lang={lang} activeLens={activeLens} onClear={onClearLens} />
           </div>
 

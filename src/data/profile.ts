@@ -6,8 +6,8 @@ export const professions: Profession[] = [
     title: { es: 'Profesor en Informática', en: 'CS Teacher (In Training)' },
     tagline: { es: 'Pedagogía y didáctica', en: 'Pedagogy & didactics' },
     description: {
-      es: 'Futuro docente comprometido con mejorar la enseñanza de la tecnología, fomentando el pensamiento crítico y la creatividad en el aula.',
-      en: 'Future teacher committed to improving how technology is taught, encouraging critical thinking and creativity in the classroom.',
+      es: 'Futuro docente con ganas de aportar a la enseñanza de la tecnología, buscando despertar curiosidad y criterio propio en el aula.',
+      en: 'Future teacher eager to bring clarity to tech education, encouraging curiosity and independent thinking in class.',
     },
     skills: [
       { es: 'Pedagogía', en: 'Pedagogy' },
@@ -22,8 +22,8 @@ export const professions: Profession[] = [
     title: { es: 'Ciberseguridad', en: 'Cybersecurity' },
     tagline: { es: 'Redes, SIEM y defensa', en: 'Networks, SIEM & defense' },
     description: {
-      es: 'Autodidacta apasionado por la protección de sistemas y la seguridad de infraestructuras críticas, con enfoque ético y preventivo.',
-      en: 'Self-taught practitioner focused on system protection, network defense, and critical infrastructure security with a preventive approach.',
+      es: 'Formación continua en protección de sistemas, redes e infraestructura crítica, siempre desde un enfoque ético y preventivo.',
+      en: 'Ongoing study in system protection, network defense, and critical infrastructure from an ethical, preventive perspective.',
     },
     skills: [
       { es: 'Análisis de riesgos', en: 'Risk Analysis' },
@@ -38,8 +38,8 @@ export const professions: Profession[] = [
     title: { es: 'Desarrollador', en: 'Developer' },
     tagline: { es: 'Web, Java y Python', en: 'Web, Java & Python' },
     description: {
-      es: 'Construyendo soluciones con código limpio y buenas prácticas, enfocado en desarrollo web y aplicaciones educativas.',
-      en: 'Building solutions with clean code and sound practices, focused on web development and educational applications.',
+      es: 'Desarrollo aplicaciones web y herramientas educativas en Java, Python y TypeScript, cuidando que el código sea claro y fácil de mantener.',
+      en: 'Building web apps and educational tools in Java, Python, and TypeScript with readable, maintainable code.',
     },
     skills: [
       { es: 'HTML / CSS / TS', en: 'HTML / CSS / TS' },
@@ -129,7 +129,7 @@ export const timelineEntries: TimelineEntry[] = [
     id: 'cerp-profesorado',
     date: { es: '2024 — Actualidad', en: '2024 — Present' },
     title: { es: 'Estudiante de Profesorado en Informática', en: 'Computer Science Teaching Degree (In Progress)' },
-    institution: 'CeRP Litoral Norte',
+    institution: 'CeRP del Litoral',
     description: {
       es: 'Carrera de grado orientada a la enseñanza de informática en educación media. Formación en pedagogía, didáctica y tecnología educativa.',
       en: 'Undergraduate teaching degree focused on secondary-level computer science education, covering pedagogy, didactics, and educational tech.',

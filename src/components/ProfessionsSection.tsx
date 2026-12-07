@@ -19,6 +19,29 @@ interface ProfessionsSectionProps {
   onSelectLens: (lens: LensId) => void;
 }
 
+const professionColors: Record<Profession['id'], { icon: string; hover: string; tag: string }> = {
+  educacion: {
+    icon: 'border-emerald-500/25 bg-emerald-500/10 text-emerald-300',
+    hover: 'hover:border-emerald-400/35',
+    tag: 'text-emerald-300/90',
+  },
+  cybersec: {
+    icon: 'border-cyan-500/25 bg-cyan-500/10 text-cyan-300',
+    hover: 'hover:border-cyan-400/35',
+    tag: 'text-cyan-300/90',
+  },
+  dev: {
+    icon: 'border-violet-500/25 bg-violet-500/10 text-violet-300',
+    hover: 'hover:border-violet-400/35',
+    tag: 'text-violet-300/90',
+  },
+  tecnico: {
+    icon: 'border-amber-500/25 bg-amber-500/10 text-amber-300',
+    hover: 'hover:border-amber-400/35',
+    tag: 'text-amber-300/90',
+  },
+};
+
 function ProfessionIcon({ id }: { id: Profession['id'] }) {
   switch (id) {
     case 'educacion':
@@ -78,35 +101,33 @@ export function ProfessionsSection({ lang, activeLens, onSelectLens }: Professio
           <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
             {t.title}
           </h2>
-          <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+          <div className="section-bar" />
+          <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
         </div>
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           {professions.map((prof) => {
             const isSelected = activeLens === prof.id;
             const isDimmed = activeLens !== 'all' && !isSelected;
+            const palette = professionColors[prof.id];
 
             return (
               <button
                 key={prof.id}
                 type="button"
                 onClick={() => onSelectLens(isSelected ? 'all' : prof.id)}
-                className={`group flex flex-col justify-between rounded-2xl border p-6 text-left transition ${
+                className={`tech-card group flex flex-col justify-between rounded-2xl border p-6 text-left transition duration-200 hover:-translate-y-0.5 ${
                   isSelected
                     ? 'lens-border bg-[#0e1525]'
                     : isDimmed
                       ? 'border-white/[0.05] bg-[#090d16] opacity-55 hover:opacity-90'
-                      : 'border-white/[0.08] bg-[#0b101b] hover:border-white/20 hover:bg-[#0e1422]'
+                      : `border-white/[0.08] bg-[#0b101b] ${palette.hover} hover:bg-[#0e1422]`
                 }`}
               >
                 <div>
                   <div className="flex items-center gap-3">
                     <span
-                      className={`flex h-10 w-10 items-center justify-center rounded-xl border ${
-                        isSelected
-                          ? 'lens-border lens-bg-soft lens-text'
-                          : 'border-white/10 bg-white/[0.04] text-slate-200 group-hover:text-white'
-                      }`}
+                      className={`flex h-10 w-10 items-center justify-center rounded-xl border ${palette.icon}`}
                     >
                       <ProfessionIcon id={prof.id} />
                     </span>
@@ -114,7 +135,7 @@ export function ProfessionsSection({ lang, activeLens, onSelectLens }: Professio
                       <h3 className="font-display text-lg font-bold text-white">
                         {tText(prof.title, lang)}
                       </h3>
-                      <p className="font-mono text-[11px] text-slate-400">
+                      <p className={`font-mono text-[11px] ${palette.tag}`}>
                         {tText(prof.tagline, lang)}
                       </p>
                     </div>

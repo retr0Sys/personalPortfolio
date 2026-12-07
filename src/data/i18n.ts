@@ -16,11 +16,11 @@ export const copy = {
       cmdHint: 'Buscar',
     },
     hero: {
-      location: 'Salto, Uruguay · Profesorado en Informática',
+      location: 'Salto, Uruguay',
       greeting: 'Hola, soy',
       name: 'Thiago Sosa',
       subtitle:
-        'Estudiante de Profesorado en Informática interesado en la enseñanza, la ciberseguridad, el desarrollo de software y el soporte técnico.',
+        'Estudio Profesorado en Informática y me muevo entre la docencia, la ciberseguridad, el desarrollo y el soporte técnico.',
       roles: [
         'Estudiante de Profesorado en Informática',
         'Especialista en Ciberseguridad',
@@ -34,9 +34,9 @@ export const copy = {
       bento: {
         statusLabel: 'Estado',
         statusValue: 'Disponible para proyectos y colaboraciones',
-        focusValue: 'CeRP Litoral Norte · Prof. en Informática',
+        focusValue: 'CeRP del Litoral',
         langLabel: 'Idiomas',
-        langValue: 'Español (nativo) · Inglés avanzado (6° año EIS Salto)',
+        langValue: 'Español (nativo) · Inglés avanzado (6 años EIS Salto)',
         quoteLabel: 'Filosofía',
         quoteText: '"La educación no es llenar un balde, sino encender un fuego."',
         quoteAuthor: '— William Butler Yeats',
@@ -78,7 +78,7 @@ export const copy = {
         focusLabel: 'Enfoque',
         focusValue: 'Educación + IT + CyberSecurity + Desarrollo + Contabilidad',
         langLabel: 'Idiomas',
-        langValue: 'Español (nativo) · Inglés avanzado (6° año — EIS Salto)',
+        langValue: 'Español (nativo) · Inglés avanzado (6° años — EIS Salto)',
       },
       stats: [
         { value: 73, suffix: '+', label: 'Certificaciones' },
@@ -89,15 +89,15 @@ export const copy = {
     },
     professions: {
       title: 'Mis profesiones',
-      subtitle: 'Hacé clic en un área para enfocar el resto del portfolio en ese perfil.',
+      subtitle: 'Si querés ver solo un perfil, elegí una tarjeta para filtrar el resto de la página.',
     },
     education: {
       title: 'Educación',
-      subtitle: 'Mis valores como futuro docente',
+      subtitle: 'Lo que busco sostener como futuro docente',
     },
     tech: {
       title: 'Tecnologías y Herramientas',
-      subtitle: 'Lenguajes, seguridad defensiva, sistemas y herramientas educativas.',
+      subtitle: 'Lenguajes, seguridad, sistemas y herramientas que uso en clase y en proyectos.',
       categories: {
         all: 'Todos',
         lenguajes: 'Lenguajes',
@@ -110,7 +110,7 @@ export const copy = {
     },
     timeline: {
       title: 'Formación y Trayectoria',
-      subtitle: 'Estudios formales y aprendizaje autodidacta.',
+      subtitle: 'Estudios formales y aprendizaje por cuenta propia.',
       filters: {
         all: 'Todos',
         formal: 'Formal',
@@ -119,7 +119,7 @@ export const copy = {
     },
     projects: {
       title: 'Proyectos y Recursos Educativos',
-      subtitle: 'Proyectos de programación, auditoría de red y material educativo abierto.',
+      subtitle: 'Trabajos de programación, utilidades de red y material abierto para aprender.',
       filters: {
         all: 'Todos',
         desarrollo: 'Desarrollo',
@@ -130,15 +130,15 @@ export const copy = {
       details: 'Ver ficha',
       zoom: 'Ampliar',
       caseStudy: {
-        context: 'Contexto',
-        approach: 'Enfoque técnico',
-        takeaway: 'Aporte',
+        context: 'De qué parte',
+        approach: 'Cómo se armó',
+        takeaway: 'Qué deja',
         close: 'Cerrar',
       },
     },
     certs: {
       title: 'Certificaciones',
-      subtitle: 'Credenciales verificables seleccionadas de más de 73 certificaciones completadas.',
+      subtitle: 'Algunas de las más de 73 certificaciones y credenciales que fui completando.',
       searchPlaceholder: 'Buscar por título, tecnología o emisor...',
       allIssuers: 'Todos los emisores',
       allCategories: 'Todas las áreas',
@@ -160,7 +160,7 @@ export const copy = {
     contact: {
       title: 'Hablemos',
       subtitle:
-        '¿Tenés una idea, un proyecto o simplemente querés conversar? Me encantaría escucharte. Elegí la plataforma que prefieras para comunicarte conmigo.',
+        '¿Tenés una idea, un proyecto o simplemente querés conversar? Escribime por el canal que te quede más cómodo.',
       emailTitle: 'Email',
       copyEmail: 'Copiar',
       copied: 'Copiado',
@@ -194,11 +194,11 @@ export const copy = {
       cmdHint: 'Quick jump',
     },
     hero: {
-      location: 'Salto, Uruguay · CS Teaching Student',
+      location: 'Salto, Uruguay',
       greeting: "Hi, I'm",
       name: 'Thiago Sosa',
       subtitle:
-        'Computer Science Teaching student focused on education, cybersecurity, software development, and IT support.',
+        'Computer Science teaching student working across education, cybersecurity, software development, and IT support.',
       roles: [
         'Computer Science Teaching Student',
         'Cybersecurity Specialist',
@@ -212,9 +212,9 @@ export const copy = {
       bento: {
         statusLabel: 'Status',
         statusValue: 'Available for projects & collaboration',
-        focusValue: 'CeRP Litoral Norte · CS Teaching Degree',
+        focusValue: 'CeRP del Litoral',
         langLabel: 'Languages',
-        langValue: 'Spanish (native) · Advanced English (6th year EIS Salto)',
+        langValue: 'Spanish (native) · Advanced English (6 years EIS Salto)',
         quoteLabel: 'Philosophy',
         quoteText: '"Education is not the filling of a pail, but the lighting of a fire."',
         quoteAuthor: '— William Butler Yeats',
@@ -267,15 +267,15 @@ export const copy = {
     },
     professions: {
       title: 'My professions',
-      subtitle: 'Click an area to filter the rest of the portfolio around it.',
+      subtitle: 'Pick a card if you want to filter the rest of the page around that role.',
     },
     education: {
       title: 'Education',
-      subtitle: 'My core values as a future teacher',
+      subtitle: 'What I aim to uphold as a future teacher',
     },
     tech: {
       title: 'Technologies & Tools',
-      subtitle: 'Languages, defensive security, systems, and educational tools.',
+      subtitle: 'Languages, security tools, systems, and resources I use in projects and class.',
       categories: {
         all: 'All',
         lenguajes: 'Languages',
@@ -288,7 +288,7 @@ export const copy = {
     },
     timeline: {
       title: 'Education & Background',
-      subtitle: 'Formal studies and self-taught learning.',
+      subtitle: 'Formal studies and self-taught work.',
       filters: {
         all: 'All',
         formal: 'Formal',
@@ -297,7 +297,7 @@ export const copy = {
     },
     projects: {
       title: 'Projects & Educational Resources',
-      subtitle: 'Programming projects, network auditing utilities, and open learning materials.',
+      subtitle: 'Programming practice, network tools, and open learning materials.',
       filters: {
         all: 'All',
         desarrollo: 'Development',
@@ -305,18 +305,18 @@ export const copy = {
       },
       viewGithub: 'View on GitHub',
       viewResource: 'Open resource',
-      details: 'Case study',
+      details: 'Details',
       zoom: 'Zoom in',
       caseStudy: {
-        context: 'Context',
-        approach: 'Approach',
+        context: 'Background',
+        approach: 'How it was built',
         takeaway: 'Takeaway',
         close: 'Close',
       },
     },
     certs: {
       title: 'Certifications',
-      subtitle: 'Verifiable credentials selected from 73+ completed certifications.',
+      subtitle: 'A selection from the 73+ certifications and credentials I have completed.',
       searchPlaceholder: 'Search by title, skill, or issuer...',
       allIssuers: 'All issuers',
       allCategories: 'All areas',
@@ -338,7 +338,7 @@ export const copy = {
     contact: {
       title: "Let's talk",
       subtitle:
-        'Have an idea, a project, or just want to chat? I would love to hear from you. Pick whichever platform works best.',
+        'Have an idea, a project, or just want to chat? Reach out through whichever platform suits you best.',
       emailTitle: 'Email',
       copyEmail: 'Copy',
       copied: 'Copied',

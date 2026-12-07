@@ -7,32 +7,42 @@
     --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
 
     --lens-accent: #22d3ee;
-    --lens-accent-soft: rgba(34, 211, 238, 0.10);
-    --lens-accent-border: rgba(34, 211, 238, 0.30);
+    --lens-accent-2: #818cf8;
+    --lens-accent-soft: rgba(34, 211, 238, 0.12);
+    --lens-accent-2-soft: rgba(129, 140, 248, 0.10);
+    --lens-accent-border: rgba(34, 211, 238, 0.34);
   }
 
   [data-lens="educacion"] {
     --lens-accent: #34d399;
-    --lens-accent-soft: rgba(52, 211, 153, 0.10);
-    --lens-accent-border: rgba(52, 211, 153, 0.32);
+    --lens-accent-2: #2dd4bf;
+    --lens-accent-soft: rgba(52, 211, 153, 0.12);
+    --lens-accent-2-soft: rgba(45, 212, 191, 0.10);
+    --lens-accent-border: rgba(52, 211, 153, 0.36);
   }
 
   [data-lens="cybersec"] {
     --lens-accent: #22d3ee;
-    --lens-accent-soft: rgba(34, 211, 238, 0.10);
-    --lens-accent-border: rgba(34, 211, 238, 0.32);
+    --lens-accent-2: #38bdf8;
+    --lens-accent-soft: rgba(34, 211, 238, 0.12);
+    --lens-accent-2-soft: rgba(56, 189, 248, 0.10);
+    --lens-accent-border: rgba(34, 211, 238, 0.36);
   }
 
   [data-lens="dev"] {
     --lens-accent: #a78bfa;
-    --lens-accent-soft: rgba(167, 139, 250, 0.10);
-    --lens-accent-border: rgba(167, 139, 250, 0.32);
+    --lens-accent-2: #38bdf8;
+    --lens-accent-soft: rgba(167, 139, 250, 0.13);
+    --lens-accent-2-soft: rgba(56, 189, 248, 0.10);
+    --lens-accent-border: rgba(167, 139, 250, 0.36);
   }
 
   [data-lens="tecnico"] {
     --lens-accent: #fbbf24;
-    --lens-accent-soft: rgba(251, 191, 36, 0.10);
-    --lens-accent-border: rgba(251, 191, 36, 0.32);
+    --lens-accent-2: #fb923c;
+    --lens-accent-soft: rgba(251, 191, 36, 0.12);
+    --lens-accent-2-soft: rgba(251, 146, 60, 0.10);
+    --lens-accent-border: rgba(251, 191, 36, 0.36);
   }
 
   html {
@@ -51,16 +61,89 @@
   }
 }
 
+/* Subtle global architectural grid */
+.bg-page-canvas {
+  background-color: #060911;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
 .bg-subtle-glow {
-  background: radial-gradient(
-    720px circle at 20% 0%,
-    var(--lens-accent-soft),
-    transparent 65%
-  );
+  background:
+    radial-gradient(640px circle at 15% 15%, var(--lens-accent-soft), transparent 62%),
+    radial-gradient(560px circle at 82% 22%, var(--lens-accent-2-soft), transparent 60%);
+}
+
+.bg-section-glow {
+  background: radial-gradient(540px circle at 85% 20%, var(--lens-accent-2-soft), transparent 68%);
+}
+
+.bg-portrait-dots {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Minimal corner brackets for featured cards */
+.tech-card {
+  position: relative;
+}
+
+.tech-card::before,
+.tech-card::after {
+  content: '';
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  pointer-events: none;
+  opacity: 0.42;
+  transition: opacity 0.25s ease, border-color 0.25s ease;
+}
+
+.tech-card::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid var(--lens-accent);
+  border-left: 1.5px solid var(--lens-accent);
+  border-top-left-radius: 14px;
+}
+
+.tech-card::after {
+  right: -1px;
+  bottom: -1px;
+  border-right: 1.5px solid var(--lens-accent);
+  border-bottom: 1.5px solid var(--lens-accent);
+  border-bottom-right-radius: 14px;
+}
+
+.tech-card:hover::before,
+.tech-card:hover::after {
+  opacity: 0.95;
+}
+
+.section-bar {
+  width: 3.5rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  border-radius: 9999px;
+  background: linear-gradient(120deg, var(--lens-accent), var(--lens-accent-2));
+  opacity: 0.9;
 }
 
 .lens-text {
   color: var(--lens-accent);
+}
+
+.lens-gradient-text {
+  background: linear-gradient(120deg, var(--lens-accent), var(--lens-accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lens-gradient-bg {
+  background: linear-gradient(120deg, var(--lens-accent), var(--lens-accent-2));
 }
 
 .lens-border {

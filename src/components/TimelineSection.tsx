@@ -28,7 +28,8 @@ export function TimelineSection({ lang, activeLens, onClearLens }: TimelineSecti
             <h2 className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
               {t.title}
             </h2>
-            <p className="mt-3 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
+            <div className="section-bar" />
+            <p className="mt-4 text-sm text-slate-400 sm:text-base">{t.subtitle}</p>
             <FocusBadge lang={lang} activeLens={activeLens} onClear={onClearLens} />
           </div>
 
@@ -57,7 +58,7 @@ export function TimelineSection({ lang, activeLens, onClearLens }: TimelineSecti
           {items.map((item) => (
             <article
               key={item.id}
-              className="relative rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5 transition hover:border-white/20 sm:p-6"
+              className="tech-card relative rounded-2xl border border-white/[0.08] bg-[#0b101b] p-5 transition hover:border-white/20 sm:p-6"
             >
               <span
                 className={`absolute top-6 -left-[31px] h-3 w-3 rounded-full border-2 border-[#05080f] sm:-left-[39px] ${

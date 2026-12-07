@@ -124,7 +124,7 @@ export function App() {
   const clearLens = useCallback(() => setActiveLens('all'), []);
 
   return (
-    <div className="min-h-screen bg-[#060911] text-slate-200">
+    <div className="bg-page-canvas min-h-screen text-slate-200">
       <Navbar
         lang={lang}
         onToggleLang={() => setLang((prev) => (prev === 'es' ? 'en' : 'es'))}
@@ -169,7 +169,6 @@ export function App() {
 
         <ContactFooter
           lang={lang}
-          onOpenTerminal={() => setTerminalOpen(true)}
           onNotify={notify}
         />
       </main>
