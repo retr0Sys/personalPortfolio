@@ -148,7 +148,7 @@ export function TerminalModal({
       case 'certs':
         appendLine(
           'out',
-          `Total histórico: 73+ certificaciones | Verificables en bóveda: ${certifications.length}\nEmisores: Google, Cisco, Fortinet, UTEC / AGESIC, OPSWAT\nLinkedIn: https://www.linkedin.com/in/thiago-sosa-993a673a6/`
+          `Total histórico: 74+ certificaciones | Verificables en bóveda: ${certifications.length}\nEmisores: Google, Cisco, Fortinet, UTEC / AGESIC, OPSWAT\nLinkedIn: https://www.linkedin.com/in/thiago-sosa-993a673a6/`
         );
         break;
 

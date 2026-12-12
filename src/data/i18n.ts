@@ -86,7 +86,7 @@ export const copy = {
         langValue: 'Español (nativo) · Inglés avanzado (6° años — EIS Salto)',
       },
       stats: [
-        { value: 73, suffix: '+', label: 'Certificaciones' },
+        { value: 74, suffix: '+', label: 'Certificaciones' },
         { value: 35, suffix: '+', label: 'Tecnologías' },
         { value: 8, suffix: '+', label: 'Años aprendiendo' },
         { value: 4, suffix: '', label: 'Áreas de enfoque' },
@@ -143,7 +143,7 @@ export const copy = {
     },
     certs: {
       title: 'Certificaciones',
-      subtitle: 'Algunas de las más de 73 certificaciones y credenciales que fui completando.',
+      subtitle: 'Algunas de las certificaciones y credenciales que fui completando.',
       searchPlaceholder: 'Buscar por título, tecnología o emisor...',
       allIssuers: 'Todos los emisores',
       allCategories: 'Todas las áreas',
@@ -269,7 +269,7 @@ export const copy = {
         langValue: 'Spanish (native) · Advanced English (6th year — EIS Salto)',
       },
       stats: [
-        { value: 73, suffix: '+', label: 'Certifications' },
+        { value: 74, suffix: '+', label: 'Certifications' },
         { value: 35, suffix: '+', label: 'Technologies' },
         { value: 8, suffix: '+', label: 'Years learning' },
         { value: 4, suffix: '', label: 'Focus areas' },
@@ -326,7 +326,7 @@ export const copy = {
     },
     certs: {
       title: 'Certifications',
-      subtitle: 'A selection from the 73+ certifications and credentials I have completed.',
+      subtitle: 'A selection from the certifications and credentials I have completed.',
       searchPlaceholder: 'Search by title, skill, or issuer...',
       allIssuers: 'All issuers',
       allCategories: 'All areas',

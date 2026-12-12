@@ -14,8 +14,8 @@ export const certifications: Certification[] = [
       es: 'Certificado profesional de Google en ciberseguridad: fundamentos, redes, detección de amenazas y respuesta a incidentes.',
       en: 'Google professional certificate covering security foundations, networking, SIEM/IDS detection, Python automation, and incident response.',
     },
-    image: 'assets/GoogleCybersecurityProfessionalCertificatev.2ThiagoSosa_page-0001.jpg',
-    verifyUrl: 'https://www.credly.com/badges/a993e7cf-af57-4a74-a688-0c4a5290b685/public_url',
+    image: 'assets/Google CybersecurityTSCOURSERA_page-0001.jpg',
+    verifyUrl: 'https://coursera.org/share/3a8425212cd0eac052c87058968e487d',
     featured: true,
   },
   {
@@ -162,6 +162,22 @@ export const certifications: Certification[] = [
     },
     image: 'assets/Technical Support FundamentalsCourseaTS_page-0001.jpg',
     verifyUrl: 'https://coursera.org/share/2fa934f06804f99ad055b662bb14988a',
+  },
+  {
+    id: 'google-operating-systems-power-user',
+    title: {
+      es: 'Operating Systems and You: Becoming a Power User',
+      en: 'Operating Systems and You: Becoming a Power User',
+    },
+    issuer: 'Google',
+    category: 'it-support',
+    lens: ['all', 'tecnico', 'educacion'],
+    description: {
+      es: 'Fundamentos de sistemas operativos, gestión de archivos y usuarios, procesos y resolución de problemas.',
+      en: 'Operating system fundamentals, file and user management, processes, and troubleshooting.',
+    },
+    image: 'assets/Operating Systems and You_ Becoming a PowerCOURSERATS_page-0001.jpg',
+    verifyUrl: 'https://coursera.org/verify/I889N5AJUUIZ',
   },
   {
     id: 'utec-web-prog',

@@ -281,7 +281,7 @@ export function HeroBento({
                 {/* Bottom-left floating stat badge */}
                 <div className="mt-3 flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-[#0b101b]/90 px-3.5 py-2 shadow-xl backdrop-blur-md sm:mt-0 sm:justify-start sm:absolute sm:-bottom-4 sm:-left-6">
                   <Award className="h-4 w-4 shrink-0 lens-text" />
-                  <span className="font-mono text-xs font-semibold text-white">73+</span>
+                  <span className="font-mono text-xs font-semibold text-white">74+</span>
                   <span className="text-xs text-slate-400">
                     {lang === 'es' ? 'Certificaciones' : 'Certifications'}
                   </span>
